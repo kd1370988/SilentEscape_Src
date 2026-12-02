@@ -1,0 +1,12 @@
+#pragma once
+
+// ==========================
+// Includes
+// ==========================
+#include <wrl/client.h>
+
+// ==========================
+// Type Alias
+// ==========================
+template<typename T>
+using ComPtr = Microsoft::WRL::ComPtr<T>;
