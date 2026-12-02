@@ -1,0 +1,1646 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Src">
+      <UniqueIdentifier>{44c14e94-c026-4249-adde-3d5defc736a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application">
+      <UniqueIdentifier>{8c923183-e576-4867-aa4f-93eb9694c29d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork">
+      <UniqueIdentifier>{ba777486-28aa-4ed6-b970-c625cf647583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Core">
+      <UniqueIdentifier>{c475fa9c-42df-42da-b0c8-7a4970d23f8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Graphics">
+      <UniqueIdentifier>{97269715-8f68-4be8-8228-42e91ac8571a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Window">
+      <UniqueIdentifier>{5039cda3-48d5-4530-9f88-32bcc74ab8ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Utility">
+      <UniqueIdentifier>{24a498e0-241a-4f1b-874d-141a50f1ce81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager">
+      <UniqueIdentifier>{f30eefa9-11b0-4159-a2cc-0433c7f2ca6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Graphics\DescriptorPool">
+      <UniqueIdentifier>{a45663e0-356d-447f-9d98-141894020cf1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager\Model">
+      <UniqueIdentifier>{ddc9b701-95af-4325-9d8e-1e7d3bef648c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager\Texture">
+      <UniqueIdentifier>{88dab3fd-ab42-4f3f-a128-b06a49e99581}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager\Model\Mesh">
+      <UniqueIdentifier>{4a6b92ee-dbc0-42ab-b805-919e66a33496}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{36771a99-48da-4669-a3f6-614ba8201a01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader">
+      <UniqueIdentifier>{4084b6d6-b3e5-4c7b-b7d0-100b46846050}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer">
+      <UniqueIdentifier>{c7e28495-e37a-49ae-b51d-500f901c8fdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Command">
+      <UniqueIdentifier>{1862c7a2-66f8-40de-82bf-7fee0dc54995}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\DepthTarget">
+      <UniqueIdentifier>{422148ad-e038-4cca-9070-cddf32bd5f53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Command\CommandList">
+      <UniqueIdentifier>{b2627c94-fafd-4dc9-ae51-8b5fb75da03c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Command\CommandQueue">
+      <UniqueIdentifier>{d16286ed-1b5e-434f-a71e-646172cf19fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Command\Fence">
+      <UniqueIdentifier>{a9b7de36-cb14-43ad-a43f-c243740f1388}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass">
+      <UniqueIdentifier>{dd79db98-5d00-49b0-bc1c-012569fd3bff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scene">
+      <UniqueIdentifier>{db737d79-3974-4300-8f24-4d458e92c55a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\GameObject">
+      <UniqueIdentifier>{95baaae9-07d9-4d76-8008-114dec9f8de0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer">
+      <UniqueIdentifier>{104ea20a-9b6e-4a9f-bcac-e194f0958fc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\BaseBuffer">
+      <UniqueIdentifier>{458921fe-508c-413e-b313-ba25685032df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\ConstantBuffer">
+      <UniqueIdentifier>{8db9f55b-5bc4-4622-b9ad-d9acce88fcbc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\VertexBuffer">
+      <UniqueIdentifier>{6593ae7d-d05a-421e-8c34-8e70e2aab7eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\IndexBuffer">
+      <UniqueIdentifier>{e0be5257-fb00-4a59-a9c7-1460b7c5ad96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\BasePass">
+      <UniqueIdentifier>{10b96f0d-7a64-4ca3-88f7-2038a76275d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\TransparentPass">
+      <UniqueIdentifier>{50e29f4d-f29b-4e3a-8ab6-5b659da92fe7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\UIPass">
+      <UniqueIdentifier>{2c921d08-96ab-4acb-bc88-66f25fb3dc81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Material">
+      <UniqueIdentifier>{e07e9efe-7e92-4c98-a161-35deb17f1ffd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Pipeline">
+      <UniqueIdentifier>{d37a4440-238c-4c06-94c6-71067c73a572}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\ColorTarget">
+      <UniqueIdentifier>{ef949888-38b0-4948-b1d3-26fdc94e9597}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager\Shader">
+      <UniqueIdentifier>{076d5b8f-d35c-48db-b8df-ad180059e5f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external">
+      <UniqueIdentifier>{d053439f-b060-428e-ba88-56d698844e36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external\meshoptimizer">
+      <UniqueIdentifier>{7eb70f36-8b6c-4618-9056-6146f93ec06f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\StructuredBuffer">
+      <UniqueIdentifier>{b1ce41c2-5781-4f16-80ba-a08418c4d71d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scene\GameScene">
+      <UniqueIdentifier>{23d0d027-c186-43fd-9f3a-c1553ee34dbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Camera">
+      <UniqueIdentifier>{809570fa-9a18-491e-be12-40033da9ce41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source">
+      <UniqueIdentifier>{327e20fe-0a62-495f-831b-d3b37a4e99fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scene\TitleScene">
+      <UniqueIdentifier>{599f3785-8250-4967-9e4c-8445c71b7d04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject">
+      <UniqueIdentifier>{e129759a-e776-420c-ae36-880ae2c2a0f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character">
+      <UniqueIdentifier>{9c658253-e353-4ef7-84be-e0bf8caa7dc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player">
+      <UniqueIdentifier>{efa6a056-5e5e-4e82-8b72-338ca0c82fcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\imgui">
+      <UniqueIdentifier>{4d9beb41-7dc4-4449-b8d9-c05bb62ac589}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\imgui\backends">
+      <UniqueIdentifier>{7bfca4e2-f48b-4708-970a-54d2205cdc60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RootSignature">
+      <UniqueIdentifier>{5bf79567-e040-4da6-a5c1-7da3d790a086}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RootSignature\RootSignatureDesc">
+      <UniqueIdentifier>{82ae2d33-34f4-4e9d-9312-3edacd239a42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\RootParameter">
+      <UniqueIdentifier>{066edd41-d13f-49fc-9929-814a7c62fc5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable">
+      <UniqueIdentifier>{d50cecdb-335f-4420-9bdc-441b6089613f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\StaticSampler">
+      <UniqueIdentifier>{fd2888a0-cc33-4c50-971f-e8186c62a993}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Raytracing">
+      <UniqueIdentifier>{5d24e40c-571d-4891-82ab-5fa4283b97ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Line">
+      <UniqueIdentifier>{7228dad9-a7f5-4ce7-996e-c919eccdc8c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\LinePass">
+      <UniqueIdentifier>{cfca3b26-83b1-494b-be1b-906353286a64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\AudioObject">
+      <UniqueIdentifier>{2157ece3-bb2c-43e0-a87e-4a3b0044b3b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\AudioObject\AudioObjectBase">
+      <UniqueIdentifier>{f76f099d-3b99-4947-9f26-55bdb4128d44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\AudioObject\DemoAudioObj">
+      <UniqueIdentifier>{453c3e51-6ca4-4d41-9e01-4eb3f606a5e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Core\Collision">
+      <UniqueIdentifier>{a9b54998-9df4-453a-953e-b60be0c2fe6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\UI">
+      <UniqueIdentifier>{4b5df99e-a582-48fe-86c6-75a126fdaff1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Animation">
+      <UniqueIdentifier>{bc043a3d-902b-4c85-866c-4b1270e9f1c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State">
+      <UniqueIdentifier>{8fd51752-ad08-480b-84dd-71bac41df1fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Base">
+      <UniqueIdentifier>{607abc24-c69d-4b57-9ed3-0dd728bfaacc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Idle">
+      <UniqueIdentifier>{b37ddf9f-73db-4884-9cc0-decfe847339c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Run">
+      <UniqueIdentifier>{5c5f3df6-594e-43f5-aa1d-54c1fb193968}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Walk">
+      <UniqueIdentifier>{4707f698-1570-4545-a2b3-345ddc6082a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Spawn">
+      <UniqueIdentifier>{04a37b05-7470-4922-912e-b0eb31504bf2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Camera\EditorCamera">
+      <UniqueIdentifier>{4ed2308c-a145-4ace-938a-dd7d8de95c6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Camera">
+      <UniqueIdentifier>{da1da716-5a6c-44d8-b209-75d0662b240e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\FrameResource">
+      <UniqueIdentifier>{74160fc1-956e-43bf-b0d5-39651921f228}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderConstants">
+      <UniqueIdentifier>{1440afac-1fab-486f-b5f5-226d96b85c16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\RenderPassManager">
+      <UniqueIdentifier>{f8c84a78-aa89-4112-9688-3ecddf6517e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderTargetManager">
+      <UniqueIdentifier>{32323f49-1aca-47b6-b4ad-509e5b659f79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\GeometryPass">
+      <UniqueIdentifier>{44af4860-72a4-4369-8e12-ccef21ac17b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\GBuffer_Opaque">
+      <UniqueIdentifier>{d7b887a0-7f62-4455-87c7-52dc1df501b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\DisplayManager">
+      <UniqueIdentifier>{ee5c0ebf-ff78-4bde-a1ee-c5aff6b8f754}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\LightingPass">
+      <UniqueIdentifier>{222c6e86-cf65-4c0f-8e31-47601febe3c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\DeferredLighting">
+      <UniqueIdentifier>{4dc22b2e-a1b2-4abd-8bed-18440cc39e93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\ShadowPass">
+      <UniqueIdentifier>{62524a75-5c8f-41a7-a125-542e64f208bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Shadow">
+      <UniqueIdentifier>{6a5ac3ce-83d3-4284-a9e2-94a509d8f3bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Audio">
+      <UniqueIdentifier>{b840b0c1-f2e1-4640-ac9c-88075ca67138}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager\Sound">
+      <UniqueIdentifier>{3ddb984a-acdd-454e-bf99-e92e50d26f87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Audio\AudioSource">
+      <UniqueIdentifier>{1d78211e-75bb-4a7b-997f-001cfdcb6620}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Audio\AudioEngine">
+      <UniqueIdentifier>{9ca57cb8-18bd-46a7-8c86-825cb5c899f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\ShadowPass\DynamicCSM">
+      <UniqueIdentifier>{6d5c22e4-aa34-43f7-9a6d-26d1c355660e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\ShadowPass\StaticShadow">
+      <UniqueIdentifier>{ef52f45b-3e40-4b17-8e26-2daa00d4c37e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\UnlitPass">
+      <UniqueIdentifier>{e702b918-5402-4bc0-b9b2-37ea5f3c4320}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Unlit">
+      <UniqueIdentifier>{4165a0b5-0852-4e9c-ae1f-263b25d4fb10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Raytracing">
+      <UniqueIdentifier>{96d8d0d6-84a5-45c6-ab6f-b4c1ef87c3af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\ComputeSkinningPass">
+      <UniqueIdentifier>{acd0f626-decc-4d36-9610-42575791316a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\RWStructuredBuffer">
+      <UniqueIdentifier>{7515a921-1bad-413e-aba8-af5df7833a5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass">
+      <UniqueIdentifier>{66a4a55f-d870-44cb-8ad9-3b887f89c736}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\Buffer\BufferPool">
+      <UniqueIdentifier>{c13121c5-23fb-4d81-aff2-4de7a346b825}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Compute">
+      <UniqueIdentifier>{7dc50e69-40f6-4512-a6d8-363ca0c50fb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Graphics\Light">
+      <UniqueIdentifier>{6ac6ab98-105e-4033-a629-6635d6bcaa70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\ToneMap">
+      <UniqueIdentifier>{de9eee0b-c309-45f7-a9c1-6933cbb72616}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\PostProcess">
+      <UniqueIdentifier>{c4fc2bd5-94f8-438b-ab59-26f370348665}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\RaytracedReflectionPass">
+      <UniqueIdentifier>{fb1d426d-c066-40d8-8b44-632a3be8b926}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\AS">
+      <UniqueIdentifier>{698c40b1-c851-4c69-907d-bbe684577bc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\ResourceManager\Effect">
+      <UniqueIdentifier>{ffd9fbfd-cf04-46ee-a9d5-578aee4def84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Road">
+      <UniqueIdentifier>{45250778-5c1b-42b4-a1a1-fc89e68ecb93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\LightingPass\CloseRayLightingPass">
+      <UniqueIdentifier>{58371a79-26ae-4f79-956f-791ca3a39920}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy">
+      <UniqueIdentifier>{bf4d7b96-5e80-4430-9887-10f8d850e5d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\EnemyBase">
+      <UniqueIdentifier>{70b71ed9-9126-4e8a-8962-03fa559c9ce6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State">
+      <UniqueIdentifier>{22300070-c031-42ae-b9b7-e00cfe83bdf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\Base">
+      <UniqueIdentifier>{1e7c8a00-bec8-4a0d-a898-0903f6ac19f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI">
+      <UniqueIdentifier>{841047d1-74cf-468e-9818-4dee5cd46728}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Cursor">
+      <UniqueIdentifier>{fb50c57b-213e-43ca-8839-3ec6c31edf72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\Walker">
+      <UniqueIdentifier>{a42fd75a-08f1-4c17-b07f-3e275c2ef79d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Road\StraightRoad">
+      <UniqueIdentifier>{5e66a868-5e9f-4851-b70d-b872f6ff03ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Road\CrossRoad">
+      <UniqueIdentifier>{68abb67d-28dc-412a-ab25-774e499cfc6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Road\CurveRoad">
+      <UniqueIdentifier>{4f038fe5-eba5-4b40-b608-141615620b95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Road\EndRoad">
+      <UniqueIdentifier>{cdda3d92-5d39-4bde-b219-db70cea99c78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Road\StartRoad">
+      <UniqueIdentifier>{5608d38d-389a-4643-ae4c-fd8cb6391d0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Room">
+      <UniqueIdentifier>{b5154dd8-3c06-447a-88c2-81e7eaa94950}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\imgui\Guizmo">
+      <UniqueIdentifier>{2a14a111-b436-473f-afef-5507f62e3e13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Barrier">
+      <UniqueIdentifier>{774a3599-1502-4300-83ff-75df02b283b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Prop">
+      <UniqueIdentifier>{225199a6-b5e2-4009-bbd7-fe9da020d71d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\PatrolRoute">
+      <UniqueIdentifier>{7528f854-c7c1-457a-80d4-b8754ee57df5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\Patrol">
+      <UniqueIdentifier>{7ca7c0f9-9307-4baf-bd89-53202bf86c98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Item">
+      <UniqueIdentifier>{f95f845e-82c9-4ea0-98be-2c52f04a5f9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Item\Pickup">
+      <UniqueIdentifier>{f9a6c50d-97ca-4738-b6e7-1c9938ba5ed7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Item\Pickup\Medicine">
+      <UniqueIdentifier>{9660998c-1345-4238-ae91-114b257fae5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scene\ResultScene">
+      <UniqueIdentifier>{1204ab18-51f4-43c5-b3ac-60eb4718fbc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Sprite">
+      <UniqueIdentifier>{64b17a70-6c58-4e18-a17d-903bbb1cc900}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Light">
+      <UniqueIdentifier>{842672ec-005d-48d8-9908-d54ee5b03ce1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\Chase">
+      <UniqueIdentifier>{5e123146-a8c3-4065-b83f-f68f0eac6ea8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Navigation">
+      <UniqueIdentifier>{45576922-27c5-43c3-a943-c1b58a58ce37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Navigation\Manager">
+      <UniqueIdentifier>{05c5fc2d-72ee-4395-a575-14edc0cf1457}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Navigation\Node">
+      <UniqueIdentifier>{250e2301-8b10-47bb-9cbf-f52cf44c7ace}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\Alert">
+      <UniqueIdentifier>{c9d68fdf-5148-4871-b297-8e612281612f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\AlertReturn">
+      <UniqueIdentifier>{c8272320-2ec3-4b10-b410-8fdccac6b60b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Button">
+      <UniqueIdentifier>{7a736778-fe5b-47e8-8adb-e2c3722d7537}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Sneak">
+      <UniqueIdentifier>{dd8cb219-613b-4968-a623-6faa6a18b86b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Light\Effect">
+      <UniqueIdentifier>{b19f1c5f-913c-42df-a6df-5402154a6d40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Light\Effect\Base">
+      <UniqueIdentifier>{7067cf15-5328-42ad-b84f-9b0a1dce01b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Light\Effect\Flicker">
+      <UniqueIdentifier>{8fa07715-079e-4fa4-a1a6-25e3ad63bcc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Outline">
+      <UniqueIdentifier>{d5f3e3f3-5216-47b2-b8a5-1d7e1f26fcbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\OutlinePass">
+      <UniqueIdentifier>{904a7ce0-f143-4c23-9d40-d22ded058133}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Text">
+      <UniqueIdentifier>{1d6de5d9-4012-48c4-9373-b26f59653ea5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\UIPass\SpriteRenderer">
+      <UniqueIdentifier>{0ed8568c-a88a-4868-939f-e314ef606a33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\UIPass\TextRenderer">
+      <UniqueIdentifier>{7180c6c5-f462-4c04-8de1-c384c9b7729e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas">
+      <UniqueIdentifier>{5fec7e06-6547-46dc-bec5-b135f93ad9e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\ObjectiveManager">
+      <UniqueIdentifier>{5d7931f9-1f5d-4652-8e21-697c2ff97dd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Interaction">
+      <UniqueIdentifier>{03d0c98d-3d94-4bd0-9cd6-94a99ceedecb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Interaction\Manager">
+      <UniqueIdentifier>{cb838638-e0ef-47e2-aeb8-d148a3a4d038}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Interaction\UI">
+      <UniqueIdentifier>{3f921759-46e9-485f-9a9c-3febc280d133}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\AlertWait">
+      <UniqueIdentifier>{f8bf68c3-03e9-46e7-8050-a9793ab5bcde}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\Bloom">
+      <UniqueIdentifier>{6f811334-f60a-4c59-8708-00f75fbc5e9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Scene">
+      <UniqueIdentifier>{92f4e22e-3c76-4c1b-8738-ae78576aebbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Scene\SceneManager">
+      <UniqueIdentifier>{64b14bdb-9543-4ecb-8ae9-cd7ac3d6a5fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Scene\BaseScene">
+      <UniqueIdentifier>{a8c3f726-1c37-443c-9458-cf04681209bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\Vignette">
+      <UniqueIdentifier>{98ecea90-22e8-437f-9335-7892c3a641d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\ColorGrading">
+      <UniqueIdentifier>{1497320f-3ae1-4f65-872c-c5f0ebde36da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\ChromaticAberration">
+      <UniqueIdentifier>{483e1c9a-036f-4c01-80ab-a2be531dd831}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\FilmGrain">
+      <UniqueIdentifier>{71db2996-ca6b-4a79-8485-dcf4d371a672}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\PostProcessPass\Sharpen">
+      <UniqueIdentifier>{d5481824-680d-4f8f-9df9-8db25d0e82e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\Sprite3DPass">
+      <UniqueIdentifier>{a4c28ca8-ec8f-4432-834e-ffae27d528b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shader\Source\Sprite3D">
+      <UniqueIdentifier>{bbc7b074-d15e-4c87-8ace-ead841a374a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\HearingCSPass">
+      <UniqueIdentifier>{ae617300-efa0-4a0a-b41a-6fea5344346b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Renderer\RenderPass\AudioRaytracingPass">
+      <UniqueIdentifier>{7ab3c0a6-3d32-4278-816b-c94ed1408bad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Sound">
+      <UniqueIdentifier>{a16a67dd-7d71-4a07-a02f-95b26b276e51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scene\LoadingScene">
+      <UniqueIdentifier>{49e35582-ad8c-4078-a5b8-0aeaf7635069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Loading">
+      <UniqueIdentifier>{202df379-a4a6-472d-9382-38e867db1dc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\Attack">
+      <UniqueIdentifier>{d882f338-9d51-4c9c-b7f1-a5d25c3e636c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scene\GameOverScene">
+      <UniqueIdentifier>{77388bb3-7b6f-4379-8bae-72871426492d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Player\State\Deth">
+      <UniqueIdentifier>{7fc65027-cb99-4d83-be96-4458fe45396b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\AudioObject\StunGrenade">
+      <UniqueIdentifier>{a1be64c2-c84c-4c50-9297-16bb5a24a8da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Character\Enemy\State\Stun">
+      <UniqueIdentifier>{e6aef610-9597-4861-ae89-2acc7788797a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Scene\BaseScene\ImGui">
+      <UniqueIdentifier>{5a24eac8-7922-4d3d-aa69-7a2d6f57b121}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\FrameWork\Scene\BaseScene\Loader">
+      <UniqueIdentifier>{414d204a-ff98-4f70-a09d-1fc8a24b3065}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\Item\Pickup\Grenade">
+      <UniqueIdentifier>{b09ef548-f2a0-4792-8bd0-f06b3c2101f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\GameObject\UI\Item">
+      <UniqueIdentifier>{76ca94b1-f7fd-4ade-8109-f299edd9b12a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Framework\App.h">
+      <Filter>Src\FrameWork</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\ResourceManager.h">
+      <Filter>Src\FrameWork\ResourceManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Texture\Texture.h">
+      <Filter>Src\FrameWork\ResourceManager\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Texture\TextureManager.h">
+      <Filter>Src\FrameWork\ResourceManager\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Model\Mesh\Mesh.h">
+      <Filter>Src\FrameWork\ResourceManager\Model\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Utility\FileUtil.h">
+      <Filter>Src\FrameWork\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Utility\InlineUtil.h">
+      <Filter>Src\FrameWork\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Window\Window.h">
+      <Filter>Src\FrameWork\Window</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Graphics\Graphics.h">
+      <Filter>Src\FrameWork\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Graphics\DescriptorPool\DescriptorPool.h">
+      <Filter>Src\FrameWork\Graphics\DescriptorPool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Graphics\DescriptorPool\Pool.h">
+      <Filter>Src\FrameWork\Graphics\DescriptorPool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\Common.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\ComPtr.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Pch.h">
+      <Filter>Src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Renderer.h">
+      <Filter>Src\FrameWork\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\ColorTarget\ColorTarget.h">
+      <Filter>Src\FrameWork\Renderer\ColorTarget</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Command\CommandList\CommandList.h">
+      <Filter>Src\FrameWork\Renderer\Command\CommandList</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Command\CommandQueue\CommandQueue.h">
+      <Filter>Src\FrameWork\Renderer\Command\CommandQueue</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Command\Fence\Fence.h">
+      <Filter>Src\FrameWork\Renderer\Command\Fence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\DepthTarget\DepthTarget.h">
+      <Filter>Src\FrameWork\Renderer\DepthTarget</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Scene\SceneManager\SceneManager.h">
+      <Filter>Src\FrameWork\Scene\SceneManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Scene\BaseScene\BaseScene.h">
+      <Filter>Src\FrameWork\Scene\BaseScene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\GameObject\GameObject.h">
+      <Filter>Src\FrameWork\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\BaseBuffer\BaseBuffer.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\BaseBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\ConstantBuffer\ConstantBuffer.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\ConstantBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\VertexBuffer\VertexBuffer.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\VertexBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\IndexBuffer\IndexBuffer.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\IndexBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\BasePass\BasePass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\BasePass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\TransparentPass\TransparentPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\TransparentPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\UIPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Material\Material.h">
+      <Filter>Src\FrameWork\Renderer\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Pipeline\PipelineState.h">
+      <Filter>Src\FrameWork\Renderer\Pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Pipeline\PipelineManager.h">
+      <Filter>Src\FrameWork\Renderer\Pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Shader\Shader.h">
+      <Filter>Src\FrameWork\ResourceManager\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Shader\ShaderManager.h">
+      <Filter>Src\FrameWork\ResourceManager\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Model\Model.h">
+      <Filter>Src\FrameWork\ResourceManager\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Model\ModelManager.h">
+      <Filter>Src\FrameWork\ResourceManager\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Model\Mesh\ResMesh.h">
+      <Filter>Src\FrameWork\ResourceManager\Model\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="..\External\Include\meshoptimizer\src\meshoptimizer.h">
+      <Filter>external\meshoptimizer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\StructuredBuffer\StructuredBuffer.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\StructuredBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Scene\GameScene\GameScene.h">
+      <Filter>Src\Application\Scene\GameScene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Camera\Camera.h">
+      <Filter>Src\FrameWork\Renderer\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\EngineConfig.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Scene\TitleScene\TitleScene.h">
+      <Filter>Src\Application\Scene\TitleScene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\Player.h">
+      <Filter>Src\Application\GameObject\Character\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\RenderItem.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\imgui\imgui.h">
+      <Filter>Src\FrameWork\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\imgui\imgui_internal.h">
+      <Filter>Src\FrameWork\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\imgui\backends\imgui_impl_dx12.h">
+      <Filter>Src\FrameWork\imgui\backends</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\imgui\backends\imgui_impl_win32.h">
+      <Filter>Src\FrameWork\imgui\backends</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\json.hpp">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Utility\JsonUtil.h">
+      <Filter>Src\FrameWork\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Utility\Guid.h">
+      <Filter>Src\FrameWork\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\ObjectFactory.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\InputManager.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\Time.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootSignatureDesc.h">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignature.h">
+      <Filter>Src\FrameWork\Renderer\RootSignature</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\RootParameter.h">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\RootParameter</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable\DescriptorTable.h">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSigManager.h">
+      <Filter>Src\FrameWork\Renderer\RootSignature</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\StaticSampler\StaticSampler.h">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\StaticSampler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Material\MaterialManager.h">
+      <Filter>Src\FrameWork\Renderer\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\LinePass\LinePass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\LinePass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\AudioObject\AudioObjectBase\AudioObjectBase.h">
+      <Filter>Src\Application\GameObject\AudioObject\AudioObjectBase</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\AudioObject\DemoAudioObj\DemoAudioObj.h">
+      <Filter>Src\Application\GameObject\AudioObject\DemoAudioObj</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\Collision\CollisionManager.h">
+      <Filter>Src\FrameWork\Core\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\Collision\CollisionAlgorithms.h">
+      <Filter>Src\FrameWork\Core\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Animation\Animator.h">
+      <Filter>Src\FrameWork\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Base\PlayerStateBase.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Idle\PlayerIdleState.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Idle</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Run\PlayerRunState.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Run</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Walk\PlayerWalkState.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Walk</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Spawn\PlayerSpawnState.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Spawn</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Camera\EditorCamera\EditorCamera.h">
+      <Filter>Src\FrameWork\Renderer\Camera\EditorCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Camera\ObjectTrackingCamera.h">
+      <Filter>Src\Application\GameObject\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\FrameResource\FrameResource.h">
+      <Filter>Src\FrameWork\Renderer\FrameResource</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderConstants\RenderConstants.h">
+      <Filter>Src\FrameWork\Renderer\RenderConstants</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\RenderPassManager\RenderPassManager.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\RenderPassManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderTargetManager\RenderTargetManager.h">
+      <Filter>Src\FrameWork\Renderer\RenderTargetManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\GeometryPass\GeometryPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\GeometryPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\DisplayManager\DisplayManager.h">
+      <Filter>Src\FrameWork\Renderer\DisplayManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\LightingPass\LightingPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\LightingPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Audio\AudioEngine\AudioEngine.h">
+      <Filter>Src\FrameWork\Audio\AudioEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Audio\AudioSource\AudioSource.h">
+      <Filter>Src\FrameWork\Audio\AudioSource</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Sound\Sound.h">
+      <Filter>Src\FrameWork\ResourceManager\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Sound\SoundManager.h">
+      <Filter>Src\FrameWork\ResourceManager\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\ShadowPass\DynamicCSM\DynamicCSMPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\ShadowPass\DynamicCSM</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\ShadowPass\StaticShadow\StaticShadowPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\ShadowPass\StaticShadow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\EventManager.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UnlitPass\UnlitPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UnlitPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Raytracing\RaytracingManager.h">
+      <Filter>Src\FrameWork\Renderer\Raytracing</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\ComputeSkinningPass\ComputeSkinningPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\ComputeSkinningPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\RWStructuredBuffer\RWStructuredBuffer.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\RWStructuredBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessManager.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\Buffer\BufferPool\BufferPool.h">
+      <Filter>Src\FrameWork\Renderer\Buffer\BufferPool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Graphics\Light\LightManager.h">
+      <Filter>Src\FrameWork\Graphics\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\ToneMap\TonemapPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\ToneMap</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\DebugUIManager.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\RaytracedReflectionPass\RaytracedReflectionPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\RaytracedReflectionPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Effect\Effect.h">
+      <Filter>Src\FrameWork\ResourceManager\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\LightingPass\CloseRayLightingPass\CloseRayLightingPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\LightingPass\CloseRayLightingPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\Effect\EffectManager.h">
+      <Filter>Src\FrameWork\ResourceManager\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\EnemyBase\EnemyBase.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\EnemyBase</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Base\EnemyStateBase.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Cursor\Cursor.h">
+      <Filter>Src\Application\GameObject\UI\Cursor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\Walker\WalkerEnemy.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\Walker</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Road\StraightRoad\StraightRoad.h">
+      <Filter>Src\Application\GameObject\Road\StraightRoad</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Road\CrossRoad\CrossRoad.h">
+      <Filter>Src\Application\GameObject\Road\CrossRoad</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Road\CurveRoad\CurveRoad.h">
+      <Filter>Src\Application\GameObject\Road\CurveRoad</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Road\EndRoad\EndRoad.h">
+      <Filter>Src\Application\GameObject\Road\EndRoad</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Road\StartRoad\StartRoad.h">
+      <Filter>Src\Application\GameObject\Road\StartRoad</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Room\Room.h">
+      <Filter>Src\Application\GameObject\Room</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\imgui\Guizmo\ImGuizmo.h">
+      <Filter>Src\FrameWork\imgui\Guizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Barrier\Barrier.h">
+      <Filter>Src\Application\GameObject\Barrier</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Prop\Prop.h">
+      <Filter>Src\Application\GameObject\Prop</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\PatrolRoute\PatrolRoute.h">
+      <Filter>Src\Application\GameObject\PatrolRoute</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Patrol\EnemyPatrolState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Patrol</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Item\Pickup\PickupItem.h">
+      <Filter>Src\Application\GameObject\Item\Pickup</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Item\Pickup\Medicine\Medicine.h">
+      <Filter>Src\Application\GameObject\Item\Pickup\Medicine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Scene\ResultScene\ResultScene.h">
+      <Filter>Src\Application\Scene\ResultScene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Sprite\Sprite.h">
+      <Filter>Src\Application\GameObject\UI\Sprite</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Light\LightObject.h">
+      <Filter>Src\Application\GameObject\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Chase\EnemyChaseState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Chase</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Navigation\Node\NavigationNode.h">
+      <Filter>Src\Application\GameObject\Navigation\Node</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Navigation\Manager\NavigationManager.h">
+      <Filter>Src\Application\GameObject\Navigation\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Alert\EnemyAlertState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Alert</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\AlertReturn\EnemyAlertReturnState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\AlertReturn</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Button\Button.h">
+      <Filter>Src\Application\GameObject\UI\Button</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Sneak\PlayerSneakState.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Sneak</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Light\Effect\Base\LightEffectBase.h">
+      <Filter>Src\Application\GameObject\Light\Effect\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Light\Effect\Flicker\LightEffectFlicker.h">
+      <Filter>Src\Application\GameObject\Light\Effect\Flicker</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\Random.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\OutlinePass\OutlinePass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\OutlinePass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Text\Text.h">
+      <Filter>Src\Application\GameObject\UI\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\SpriteRenderer\SpriteRenderer.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass\SpriteRenderer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\TextRenderer.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass\TextRenderer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas\FontAtlas.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\ObjectiveManager\ObjectiveManager.h">
+      <Filter>Src\Application\GameObject\ObjectiveManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Interaction\Manager\InteractionManager.h">
+      <Filter>Src\Application\GameObject\Interaction\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Interaction\UI\InteractionUI.h">
+      <Filter>Src\Application\GameObject\Interaction\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\AlertWait\EnemyAlertWaitState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\AlertWait</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\Bloom\BloomPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\Bloom</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\Vignette\VignettePass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\Vignette</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\ColorGrading\ColorGradingPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\ColorGrading</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\ChromaticAberration\ChromaticAberrationPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\ChromaticAberration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\FilmGrain\FilmGrainPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\FilmGrain</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\Sharpen\SharpenPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\Sharpen</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\Sprite3DPass\Sprite3DPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\Sprite3DPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\HearingCSPass\HearingCSPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\HearingCSPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Renderer\RenderPass\AudioRaytracingPass\AudioRaytracingPass.h">
+      <Filter>Src\FrameWork\Renderer\RenderPass\AudioRaytracingPass</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Core\HearingSound.h">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Sound\SoundUI.h">
+      <Filter>Src\Application\GameObject\UI\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Scene\LoadingScene\LoadingScene.h">
+      <Filter>Src\Application\Scene\LoadingScene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\ResourceManager\ResourceCollector.h">
+      <Filter>Src\FrameWork\ResourceManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Loading\LoadingUI.h">
+      <Filter>Src\Application\GameObject\UI\Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Attack\EnemyAttackState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Scene\GameOverScene\GameOverScene.h">
+      <Filter>Src\Application\Scene\GameOverScene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Deth\PlayerDethState.h">
+      <Filter>Src\Application\GameObject\Character\Player\State\Deth</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\AudioObject\StunGrenade\StunGrenade.h">
+      <Filter>Src\Application\GameObject\AudioObject\StunGrenade</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Stun\EnemyStunState.h">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Stun</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Scene\BaseScene\ImGui\SceneImGui.h">
+      <Filter>Src\FrameWork\Scene\BaseScene\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Framework\Scene\BaseScene\Loader\SceneLoader.h">
+      <Filter>Src\FrameWork\Scene\BaseScene\Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\Item\Pickup\Grenade\PickupGrenade.h">
+      <Filter>Src\Application\GameObject\Item\Pickup\Grenade</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\GameObject\UI\Item\ItemUI.h">
+      <Filter>Src\Application\GameObject\UI\Item</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\App.cpp">
+      <Filter>Src\FrameWork</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\ResourceManager.cpp">
+      <Filter>Src\FrameWork\ResourceManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Texture\TextureManager.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Utility\FileUtil.cpp">
+      <Filter>Src\FrameWork\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Window\Window.cpp">
+      <Filter>Src\FrameWork\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Graphics\Graphics.cpp">
+      <Filter>Src\FrameWork\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Graphics\DescriptorPool\DescriptorPool.cpp">
+      <Filter>Src\FrameWork\Graphics\DescriptorPool</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Pch.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Texture\Texture.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Renderer.cpp">
+      <Filter>Src\FrameWork\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\ColorTarget\ColorTarget.cpp">
+      <Filter>Src\FrameWork\Renderer\ColorTarget</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Command\CommandList\CommandList.cpp">
+      <Filter>Src\FrameWork\Renderer\Command\CommandList</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Command\CommandQueue\CommandQueue.cpp">
+      <Filter>Src\FrameWork\Renderer\Command\CommandQueue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Command\Fence\Fence.cpp">
+      <Filter>Src\FrameWork\Renderer\Command\Fence</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\DepthTarget\DepthTarget.cpp">
+      <Filter>Src\FrameWork\Renderer\DepthTarget</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Scene\SceneManager\SceneManager.cpp">
+      <Filter>Src\FrameWork\Scene\SceneManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Scene\BaseScene\BaseScene.cpp">
+      <Filter>Src\FrameWork\Scene\BaseScene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Buffer\VertexBuffer\VertexBuffer.cpp">
+      <Filter>Src\FrameWork\Renderer\Buffer\VertexBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Buffer\IndexBuffer\IndexBuffer.cpp">
+      <Filter>Src\FrameWork\Renderer\Buffer\IndexBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\TransparentPass\TransparentPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\TransparentPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\UIPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Material\Material.cpp">
+      <Filter>Src\FrameWork\Renderer\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Pipeline\PipelineState.cpp">
+      <Filter>Src\FrameWork\Renderer\Pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Pipeline\PipelineManager.cpp">
+      <Filter>Src\FrameWork\Renderer\Pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Shader\Shader.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Shader\ShaderManager.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Model\ModelManager.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Model\Mesh\ResMesh.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Model\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\allocator.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\clusterizer.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\indexcodec.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\indexgenerator.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\overdrawoptimizer.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\simplifier.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\spatialorder.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\stripifier.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vcacheoptimizer.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vertexcodec.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vertexfilter.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vfetchoptimizer.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Buffer\StructuredBuffer\StructuredBuffer.cpp">
+      <Filter>Src\FrameWork\Renderer\Buffer\StructuredBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Model\Mesh\Mesh.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Model\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Scene\GameScene\GameScene.cpp">
+      <Filter>Src\Application\Scene\GameScene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Camera\Camera.cpp">
+      <Filter>Src\FrameWork\Renderer\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\BasePass\BasePass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\BasePass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Scene\TitleScene\TitleScene.cpp">
+      <Filter>Src\Application\Scene\TitleScene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\Player.cpp">
+      <Filter>Src\Application\GameObject\Character\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\imgui.cpp">
+      <Filter>Src\FrameWork\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\imgui_draw.cpp">
+      <Filter>Src\FrameWork\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\imgui_tables.cpp">
+      <Filter>Src\FrameWork\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\imgui_widgets.cpp">
+      <Filter>Src\FrameWork\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\backends\imgui_impl_dx12.cpp">
+      <Filter>Src\FrameWork\imgui\backends</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>Src\FrameWork\imgui\backends</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\GameObject\GameObject.cpp">
+      <Filter>Src\FrameWork\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Core\ObjectFactory.cpp">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Core\InputManager.cpp">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Core\Time.cpp">
+      <Filter>Src\FrameWork\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootSignatureDesc.cpp">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\RootParameter.cpp">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\RootParameter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable\DescriptorTable.cpp">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSigManager.cpp">
+      <Filter>Src\FrameWork\Renderer\RootSignature</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignature.cpp">
+      <Filter>Src\FrameWork\Renderer\RootSignature</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\StaticSampler\StaticSampler.cpp">
+      <Filter>Src\FrameWork\Renderer\RootSignature\RootSignatureDesc\StaticSampler</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Material\MaterialManager.cpp">
+      <Filter>Src\FrameWork\Renderer\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Model\Model.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\LinePass\LinePass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\LinePass</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\indexanalyzer.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\meshletutils.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\meshletcodec.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\opacitymap.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\rasterizer.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\partition.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\quantization.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\tangentspace.cpp">
+      <Filter>external\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\AudioObject\AudioObjectBase\AudioObjectBase.cpp">
+      <Filter>Src\Application\GameObject\AudioObject\AudioObjectBase</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\AudioObject\DemoAudioObj\DemoAudioObj.cpp">
+      <Filter>Src\Application\GameObject\AudioObject\DemoAudioObj</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Core\Collision\CollisionManager.cpp">
+      <Filter>Src\FrameWork\Core\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Core\Collision\CollisionAlgorithms.cpp">
+      <Filter>Src\FrameWork\Core\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Animation\Animator.cpp">
+      <Filter>Src\FrameWork\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Idle\PlayerIdleState.cpp">
+      <Filter>Src\Application\GameObject\Character\Player\State\Idle</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Run\PlayerRunState.cpp">
+      <Filter>Src\Application\GameObject\Character\Player\State\Run</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Walk\PlayerWalkState.cpp">
+      <Filter>Src\Application\GameObject\Character\Player\State\Walk</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Spawn\PlayerSpawnState.cpp">
+      <Filter>Src\Application\GameObject\Character\Player\State\Spawn</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Camera\EditorCamera\EditorCamera.cpp">
+      <Filter>Src\FrameWork\Renderer\Camera\EditorCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Camera\ObjectTrackingCamera.cpp">
+      <Filter>Src\Application\GameObject\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\RenderPassManager\RenderPassManager.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\RenderPassManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderTargetManager\RenderTargetManager.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderTargetManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\GeometryPass\GeometryPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\GeometryPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\DisplayManager\DisplayManager.cpp">
+      <Filter>Src\FrameWork\Renderer\DisplayManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\LightingPass\LightingPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\LightingPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Audio\AudioEngine\AudioEngine.cpp">
+      <Filter>Src\FrameWork\Audio\AudioEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Audio\AudioSource\AudioSource.cpp">
+      <Filter>Src\FrameWork\Audio\AudioSource</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Sound\Sound.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Sound\SoundManager.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\ShadowPass\DynamicCSM\DynamicCSMPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\ShadowPass\DynamicCSM</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\ShadowPass\StaticShadow\StaticShadowPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\ShadowPass\StaticShadow</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UnlitPass\UnlitPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UnlitPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Raytracing\RaytracingManager.cpp">
+      <Filter>Src\FrameWork\Renderer\Raytracing</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\ComputeSkinningPass\ComputeSkinningPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\ComputeSkinningPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\Buffer\RWStructuredBuffer\RWStructuredBuffer.cpp">
+      <Filter>Src\FrameWork\Renderer\Buffer\RWStructuredBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessManager.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Graphics\Light\LightManager.cpp">
+      <Filter>Src\FrameWork\Graphics\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\ToneMap\TonemapPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\ToneMap</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\RaytracedReflectionPass\RaytracedReflectionPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\RaytracedReflectionPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\LightingPass\CloseRayLightingPass\CloseRayLightingPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\LightingPass\CloseRayLightingPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Effect\Effect.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\ResourceManager\Effect\EffectManager.cpp">
+      <Filter>Src\FrameWork\ResourceManager\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\EnemyBase\EnemyBase.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\EnemyBase</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Cursor\Cursor.cpp">
+      <Filter>Src\Application\GameObject\UI\Cursor</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\Walker\WalkerEnemy.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\Walker</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Road\StraightRoad\StraightRoad.cpp">
+      <Filter>Src\Application\GameObject\Road\StraightRoad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Road\CrossRoad\CrossRoad.cpp">
+      <Filter>Src\Application\GameObject\Road\CrossRoad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Road\CurveRoad\CurveRoad.cpp">
+      <Filter>Src\Application\GameObject\Road\CurveRoad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Road\EndRoad\EndRoad.cpp">
+      <Filter>Src\Application\GameObject\Road\EndRoad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Road\StartRoad\StartRoad.cpp">
+      <Filter>Src\Application\GameObject\Road\StartRoad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Room\Room.cpp">
+      <Filter>Src\Application\GameObject\Room</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\imgui\Guizmo\ImGuizmo.cpp">
+      <Filter>Src\FrameWork\imgui\Guizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Barrier\Barrier.cpp">
+      <Filter>Src\Application\GameObject\Barrier</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Prop\Prop.cpp">
+      <Filter>Src\Application\GameObject\Prop</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\PatrolRoute\PatrolRoute.cpp">
+      <Filter>Src\Application\GameObject\PatrolRoute</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Patrol\EnemyPatrolState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Patrol</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Item\Pickup\PickupItem.cpp">
+      <Filter>Src\Application\GameObject\Item\Pickup</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Item\Pickup\Medicine\Medicine.cpp">
+      <Filter>Src\Application\GameObject\Item\Pickup\Medicine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Scene\ResultScene\ResultScene.cpp">
+      <Filter>Src\Application\Scene\ResultScene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Sprite\Sprite.cpp">
+      <Filter>Src\Application\GameObject\UI\Sprite</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Light\LightObject.cpp">
+      <Filter>Src\Application\GameObject\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Chase\EnemyChaseState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Chase</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Navigation\Node\NavigationNode.cpp">
+      <Filter>Src\Application\GameObject\Navigation\Node</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Navigation\Manager\NavigationManager.cpp">
+      <Filter>Src\Application\GameObject\Navigation\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Alert\EnemyAlertState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Alert</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\AlertReturn\EnemyAlertReturnState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\AlertReturn</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Button\Button.cpp">
+      <Filter>Src\Application\GameObject\UI\Button</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Sneak\PlayerSneakState.cpp">
+      <Filter>Src\Application\GameObject\Character\Player\State\Sneak</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Light\Effect\Flicker\LightEffectFlicker.cpp">
+      <Filter>Src\Application\GameObject\Light\Effect\Flicker</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\OutlinePass\OutlinePass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\OutlinePass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Text\Text.cpp">
+      <Filter>Src\Application\GameObject\UI\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\SpriteRenderer\SpriteRenderer.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass\SpriteRenderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\TextRenderer.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass\TextRenderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas\FontAtlas.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\ObjectiveManager\ObjectiveManager.cpp">
+      <Filter>Src\Application\GameObject\ObjectiveManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Interaction\Manager\InteractionManager.cpp">
+      <Filter>Src\Application\GameObject\Interaction\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Interaction\UI\InteractionUI.cpp">
+      <Filter>Src\Application\GameObject\Interaction\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\AlertWait\EnemyAlertWaitState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\AlertWait</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\Bloom\BloomPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\Bloom</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\Vignette\VignettePass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\Vignette</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\ColorGrading\ColorGradingPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\ColorGrading</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\ChromaticAberration\ChromaticAberrationPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\ChromaticAberration</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\FilmGrain\FilmGrainPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\FilmGrain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\Sharpen\SharpenPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\PostProcessPass\Sharpen</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\Sprite3DPass\Sprite3DPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\Sprite3DPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\HearingCSPass\HearingCSPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\HearingCSPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Renderer\RenderPass\AudioRaytracingPass\AudioRaytracingPass.cpp">
+      <Filter>Src\FrameWork\Renderer\RenderPass\AudioRaytracingPass</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Sound\SoundUI.cpp">
+      <Filter>Src\Application\GameObject\UI\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Scene\LoadingScene\LoadingScene.cpp">
+      <Filter>Src\Application\Scene\LoadingScene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Loading\LoadingUI.cpp">
+      <Filter>Src\Application\GameObject\UI\Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Attack\EnemyAttackState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Scene\GameOverScene\GameOverScene.cpp">
+      <Filter>Src\Application\Scene\GameOverScene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Deth\PlayerDethState.cpp">
+      <Filter>Src\Application\GameObject\Character\Player\State\Deth</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\AudioObject\StunGrenade\StunGrenade.cpp">
+      <Filter>Src\Application\GameObject\AudioObject\StunGrenade</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Stun\EnemyStunState.cpp">
+      <Filter>Src\Application\GameObject\Character\Enemy\State\Stun</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Scene\BaseScene\ImGui\SceneImGui.cpp">
+      <Filter>Src\FrameWork\Scene\BaseScene\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Framework\Scene\BaseScene\Loader\SceneLoader.cpp">
+      <Filter>Src\FrameWork\Scene\BaseScene\Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\Item\Pickup\Grenade\PickupGrenade.cpp">
+      <Filter>Src\Application\GameObject\Item\Pickup\Grenade</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\GameObject\UI\Item\ItemUI.cpp">
+      <Filter>Src\Application\GameObject\UI\Item</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Assets\Shaders\Source\BakeUtil.hlsli">
+      <Filter>Assets\Shader\Source</Filter>
+    </None>
+    <None Include="Assets\Shaders\Source\BRDF.hlsli">
+      <Filter>Assets\Shader\Source</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Assets\Shaders\Source\Line\Line_PS.hlsl">
+      <Filter>Assets\Shader\Source\Line</Filter>
+    </FxCompile>
+    <FxCompile Include="Assets\Shaders\Source\Line\Line_VS.hlsl">
+      <Filter>Assets\Shader\Source\Line</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <DXCTask Include="Assets\Shaders\Source\Raytracing\Audio_Raytracing.hlsl">
+      <Filter>Assets\Shader\Source\Raytracing</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\UI\UI_VS.hlsl">
+      <Filter>Assets\Shader\Source\UI</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\UI\UI_PS.hlsl">
+      <Filter>Assets\Shader\Source\UI</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\GBuffer_Opaque\GBuffer_Opaque_PS.hlsl">
+      <Filter>Assets\Shader\Source\GBuffer_Opaque</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\GBuffer_Opaque\GBuffer_Opaque_VS.hlsl">
+      <Filter>Assets\Shader\Source\GBuffer_Opaque</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\GBuffer_Opaque\GBuffer_Opaque_MS.hlsl">
+      <Filter>Assets\Shader\Source\GBuffer_Opaque</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\DeferredLighting\Fullscreen_VS.hlsl">
+      <Filter>Assets\Shader\Source\DeferredLighting</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\DeferredLighting\DeferredLighting_PS.hlsl">
+      <Filter>Assets\Shader\Source\DeferredLighting</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Shadow\Shadow_MS.hlsl">
+      <Filter>Assets\Shader\Source\Shadow</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Shadow\StaticShadow_MS.hlsl">
+      <Filter>Assets\Shader\Source\Shadow</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Unlit\Unlit_PS.hlsl">
+      <Filter>Assets\Shader\Source\Unlit</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Unlit\Unlit_MS.hlsl">
+      <Filter>Assets\Shader\Source\Unlit</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Raytracing\Lighting_Raytracing.hlsl">
+      <Filter>Assets\Shader\Source\Raytracing</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Compute\ComputeSkinning_CS.hlsl">
+      <Filter>Assets\Shader\Source\Compute</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_Tonemap_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Raytracing\Reflection_Raytracing.hlsl">
+      <Filter>Assets\Shader\Source\Raytracing</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\AS\Mesh_AS.hlsl">
+      <Filter>Assets\Shader\Source\AS</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\AS\StaticShader_AS.hlsl">
+      <Filter>Assets\Shader\Source\AS</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\AS\CSMShader_AS.hlsl">
+      <Filter>Assets\Shader\Source\AS</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\OutLine\Outline_PS.hlsl">
+      <Filter>Assets\Shader\Source\Outline</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\OutLine\Outline_MS.hlsl">
+      <Filter>Assets\Shader\Source\Outline</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_ColorGrading_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_BloomBlur_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_BloomBright_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_BloomComposite_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_Vignette_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_ChromaticAberration_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_FilmGrain_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_Sharpen_PS.hlsl">
+      <Filter>Assets\Shader\Source\PostProcess</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Sprite3D\Sprite3D_VS.hlsl">
+      <Filter>Assets\Shader\Source\Sprite3D</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Sprite3D\Sprite3D_PS.hlsl">
+      <Filter>Assets\Shader\Source\Sprite3D</Filter>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Compute\AudioHearing_CS.hlsl">
+      <Filter>Assets\Shader\Source\Compute</Filter>
+    </DXCTask>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MyGameResource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="icon1.ico" />
+  </ItemGroup>
+</Project>

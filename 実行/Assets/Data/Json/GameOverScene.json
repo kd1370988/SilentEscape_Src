@@ -1,0 +1,244 @@
+{
+    "CollisionCenterGUID": "44f24cb7-cc1b-4b46-bcac-709dcc879a42",
+    "EnvironmentSettings": {
+        "Ambient": {
+            "AmbientColor": [
+                0.20000000298023224,
+                0.20000000298023224,
+                0.20000000298023224
+            ],
+            "FogColor": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "FogEnd": 0.0,
+            "FogIntensity": 0.0,
+            "FogStart": 0.0,
+            "IBLIntensity": 0.0
+        },
+        "DirLight": {
+            "Color": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "Direction": [
+                0.5773502588272095,
+                -0.5773502588272095,
+                -0.5773502588272095
+            ],
+            "Intensity": 1.0
+        },
+        "IBLFilePath": "Assets/Texture/IBL/"
+    },
+    "FPSLimit": 120,
+    "GameObjects": [
+        {
+            "Children": [],
+            "Colliders": [],
+            "GUID": "a5df60a7-8cfd-4730-9edb-2dfadae1a746",
+            "IsActive": true,
+            "Mobility": 1,
+            "Name": "Title Back",
+            "QueueType": 8,
+            "SpriteMode": 0,
+            "TextureColor": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "TextureFilePath": "Assets\\Textures\\GameOver\\GameOverBack.dds",
+            "Transform": {
+                "Pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Rotate": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "Scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "Type": "Sprite"
+        },
+        {
+            "ButtonType": 4,
+            "Children": [],
+            "CollSize": [
+                446.0,
+                75.0
+            ],
+            "Colliders": [],
+            "DefaultTextureColor": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "DefaultTextureFilePath": "Assets\\Textures\\UI\\Title_Default.dds",
+            "GUID": "8c934518-d164-4b35-b30c-72270065cbf7",
+            "HoveredTextureColor": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "HoveredTextureFilePath": "Assets\\Textures\\UI\\Title_Hover.dds",
+            "IsActive": true,
+            "Mobility": 1,
+            "Name": "Title Button",
+            "QueueType": 8,
+            "Transform": {
+                "Pos": [
+                    100.0,
+                    600.0,
+                    0.0
+                ],
+                "Rotate": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "Scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "Type": "Button"
+        },
+        {
+            "ButtonType": 3,
+            "Children": [],
+            "CollSize": [
+                446.0,
+                75.0
+            ],
+            "Colliders": [],
+            "DefaultTextureColor": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "DefaultTextureFilePath": "Assets\\Textures\\UI\\Restart_Default.dds",
+            "GUID": "71900cea-ad68-42b8-92bf-ce120cdb38a7",
+            "HoveredTextureColor": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "HoveredTextureFilePath": "Assets\\Textures\\UI\\Restart_Hover.dds",
+            "IsActive": true,
+            "Mobility": 1,
+            "Name": "Restart Button",
+            "QueueType": 8,
+            "Transform": {
+                "Pos": [
+                    700.0,
+                    600.0,
+                    0.0
+                ],
+                "Rotate": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "Scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "Type": "Button"
+        },
+        {
+            "Children": [],
+            "Colliders": [],
+            "GUID": "0ec9e75e-89ee-4017-83ff-973da54aa74c",
+            "IsActive": true,
+            "Mobility": 1,
+            "Name": "New Cursor",
+            "QueueType": 8,
+            "Transform": {
+                "Pos": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "Rotate": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                "Scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ]
+            },
+            "Type": "Cursor"
+        }
+    ],
+    "PostProcessSettings": {
+        "PostProcess": [
+            {
+                "Enabled": false,
+                "Intensity": 0.30000001192092896,
+                "Knee": 0.10000000149011612,
+                "Name": "Bloom",
+                "Threshold": 2.0
+            },
+            {
+                "Enabled": false,
+                "Intensity": 1.0,
+                "Name": "Vignette",
+                "Radius": 2.5,
+                "Softness": 0.800000011920929
+            },
+            {
+                "Enabled": false,
+                "Intensity": 1.5,
+                "Name": "ChromaticAberration"
+            },
+            {
+                "Enabled": false,
+                "Intensity": 0.004999999888241291,
+                "Name": "FilmGrain"
+            },
+            {
+                "Enabled": true,
+                "Intensity": 0.20000000298023224,
+                "Name": "Sharpen"
+            },
+            {
+                "Brightness": -0.019999999552965164,
+                "Contrast": 0.949999988079071,
+                "Enabled": false,
+                "Name": "ColorGrading",
+                "Saturation": 2.0
+            },
+            {
+                "BaseLuminance": 100.0,
+                "ColorSpace": 0,
+                "Enabled": true,
+                "MaxLuminance": 1000.0,
+                "Name": "Tone Mapping",
+                "TonemapType": 3
+            }
+        ]
+    }
+}

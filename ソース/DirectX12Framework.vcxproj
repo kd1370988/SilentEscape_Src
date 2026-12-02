@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.props" Condition="Exists('packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.props')" />
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ba1759b4-0cfa-419a-8f5b-b8e2cdfe9ccd}</ProjectGuid>
+    <RootNamespace>DirectX12Framework</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <EnableASAN>false</EnableASAN>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <EnableASAN>false</EnableASAN>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="Dxc.props" />
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>;$(SolutionDir)/packages/assimp_native_4.1_v142.4.1.0/build/native/include;$(SolutionDir)../External/Include/meshoptimizer/src</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>;$(SolutionDir)/packages/assimp_native_4.1_v142.4.1.0/build/native/include;$(SolutionDir)../External/Include/meshoptimizer/src</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ForcedIncludeFiles>Pch.h</ForcedIncludeFiles>
+      <AdditionalIncludeDirectories>.\Src;$(ProjectDir)../External/Include;$(SolutionDir)/packages/assimp_native_4.1_v142.4.1.0/build/native/include;$(SolutionDir)../External/Include/meshoptimizer/src;$(SolutionDir)../External/Include/fastgltf;$(ProjectDir)../External/Lib/Sound;$(ProjectDir)../External/Lib/Effekseer;$(ProjectDir)../External/Include/Effekseer</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d12.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;fastgltf_d.lib;Effekseerd.lib;EffekseerRendererCommond.lib;EffekseerRendererDX12d.lib;LLGId.lib;EffekseerRendererLLGId.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)../External/Lib/fastgltf;$(ProjectDir)../External/Lib/Effekseer;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>6.6</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Assets/Shaders/Compiled/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <DXCTask>
+      <VariableName />
+    </DXCTask>
+    <DXCTask>
+      <HeaderFileOutput />
+    </DXCTask>
+    <DXCTask>
+      <ObjectFileOutput>$(ProjectDir)Assets/Shaders/Compiled/%(Filename).cso</ObjectFileOutput>
+      <ShaderModel>_6_6</ShaderModel>
+    </DXCTask>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>Pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ForcedIncludeFiles>Pch.h</ForcedIncludeFiles>
+      <AdditionalIncludeDirectories>.\Src;$(ProjectDir)../External/Include;$(SolutionDir)../External/Include/meshoptimizer/src;$(SolutionDir)../External/Include/fastgltf;$(ProjectDir)../External/Lib/Sound;$(ProjectDir)../External/Include/Effekseer;$(ProjectDir)../External/Lib/Effekseer</AdditionalIncludeDirectories>
+      <Optimization>MaxSpeed</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d12.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;fastgltf.lib;Effekseer.lib;EffekseerRendererCommon.lib;EffekseerRendererDX12.lib;LLGI.lib;EffekseerRendererLLGI.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)../External/Lib/fastgltf;$(ProjectDir)../External/Lib/Effekseer;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>6.6</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)Assets/Shaders/Compiled/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <DXCTask>
+      <VariableName />
+    </DXCTask>
+    <DXCTask>
+      <HeaderFileOutput />
+    </DXCTask>
+    <DXCTask>
+      <ObjectFileOutput>$(ProjectDir)Assets/Shaders/Compiled/%(Filename).cso</ObjectFileOutput>
+      <ShaderModel>_6_6</ShaderModel>
+    </DXCTask>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\External\Include\meshoptimizer\src\meshoptimizer.h" />
+    <ClInclude Include="resource1.h" />
+    <ClInclude Include="src\Application\GameObject\AudioObject\AudioObjectBase\AudioObjectBase.h" />
+    <ClInclude Include="src\Application\GameObject\AudioObject\DemoAudioObj\DemoAudioObj.h" />
+    <ClInclude Include="src\Application\GameObject\AudioObject\StunGrenade\StunGrenade.h" />
+    <ClInclude Include="src\Application\GameObject\Barrier\Barrier.h" />
+    <ClInclude Include="src\Application\GameObject\Camera\ObjectTrackingCamera.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\EnemyBase\EnemyBase.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\AlertReturn\EnemyAlertReturnState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\AlertWait\EnemyAlertWaitState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Alert\EnemyAlertState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Attack\EnemyAttackState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Base\EnemyStateBase.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Chase\EnemyChaseState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Patrol\EnemyPatrolState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\State\Stun\EnemyStunState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Enemy\Walker\WalkerEnemy.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\Player.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Base\PlayerStateBase.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Deth\PlayerDethState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Idle\PlayerIdleState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Run\PlayerRunState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Sneak\PlayerSneakState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Spawn\PlayerSpawnState.h" />
+    <ClInclude Include="src\Application\GameObject\Character\Player\State\Walk\PlayerWalkState.h" />
+    <ClInclude Include="src\Application\GameObject\Interaction\Manager\InteractionManager.h" />
+    <ClInclude Include="src\Application\GameObject\Interaction\UI\InteractionUI.h" />
+    <ClInclude Include="src\Application\GameObject\Item\Pickup\Grenade\PickupGrenade.h" />
+    <ClInclude Include="src\Application\GameObject\Item\Pickup\Medicine\Medicine.h" />
+    <ClInclude Include="src\Application\GameObject\Item\Pickup\PickupItem.h" />
+    <ClInclude Include="src\Application\GameObject\Light\Effect\Base\LightEffectBase.h" />
+    <ClInclude Include="src\Application\GameObject\Light\Effect\Flicker\LightEffectFlicker.h" />
+    <ClInclude Include="src\Application\GameObject\Light\LightObject.h" />
+    <ClInclude Include="src\Application\GameObject\Navigation\Manager\NavigationManager.h" />
+    <ClInclude Include="src\Application\GameObject\Navigation\Node\NavigationNode.h" />
+    <ClInclude Include="src\Application\GameObject\ObjectiveManager\ObjectiveManager.h" />
+    <ClInclude Include="src\Application\GameObject\PatrolRoute\PatrolRoute.h" />
+    <ClInclude Include="src\Application\GameObject\Prop\Prop.h" />
+    <ClInclude Include="src\Application\GameObject\Road\CrossRoad\CrossRoad.h" />
+    <ClInclude Include="src\Application\GameObject\Road\CurveRoad\CurveRoad.h" />
+    <ClInclude Include="src\Application\GameObject\Road\EndRoad\EndRoad.h" />
+    <ClInclude Include="src\Application\GameObject\Road\StartRoad\StartRoad.h" />
+    <ClInclude Include="src\Application\GameObject\Road\StraightRoad\StraightRoad.h" />
+    <ClInclude Include="src\Application\GameObject\Room\Room.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Button\Button.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Cursor\Cursor.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Item\ItemUI.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Loading\LoadingUI.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Sound\SoundUI.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Sprite\Sprite.h" />
+    <ClInclude Include="src\Application\GameObject\UI\Text\Text.h" />
+    <ClInclude Include="src\Application\Scene\GameOverScene\GameOverScene.h" />
+    <ClInclude Include="src\Application\Scene\GameScene\GameScene.h" />
+    <ClInclude Include="src\Application\Scene\LoadingScene\LoadingScene.h" />
+    <ClInclude Include="src\Application\Scene\ResultScene\ResultScene.h" />
+    <ClInclude Include="src\Application\Scene\TitleScene\TitleScene.h" />
+    <ClInclude Include="src\Framework\Animation\Animator.h" />
+    <ClInclude Include="src\Framework\App.h" />
+    <ClInclude Include="src\Framework\Audio\AudioEngine\AudioEngine.h" />
+    <ClInclude Include="src\Framework\Audio\AudioSource\AudioSource.h" />
+    <ClInclude Include="src\Framework\Core\Collision\CollisionAlgorithms.h" />
+    <ClInclude Include="src\Framework\Core\Collision\CollisionManager.h" />
+    <ClInclude Include="src\Framework\Core\Common.h" />
+    <ClInclude Include="src\Framework\Core\ComPtr.h" />
+    <ClInclude Include="src\Framework\Core\DebugUIManager.h" />
+    <ClInclude Include="src\Framework\Core\EngineConfig.h" />
+    <ClInclude Include="src\Framework\Core\EventManager.h" />
+    <ClInclude Include="src\Framework\Core\HearingSound.h" />
+    <ClInclude Include="src\Framework\Core\InputManager.h" />
+    <ClInclude Include="src\Framework\Core\json.hpp" />
+    <ClInclude Include="src\Framework\Core\ObjectFactory.h" />
+    <ClInclude Include="src\Framework\Core\Random.h" />
+    <ClInclude Include="src\Framework\Core\RenderItem.h" />
+    <ClInclude Include="src\Framework\Core\Time.h" />
+    <ClInclude Include="src\Framework\GameObject\GameObject.h" />
+    <ClInclude Include="src\Framework\Graphics\DescriptorPool\DescriptorPool.h" />
+    <ClInclude Include="src\Framework\Graphics\DescriptorPool\Pool.h" />
+    <ClInclude Include="src\Framework\Graphics\Graphics.h" />
+    <ClInclude Include="src\Framework\Graphics\Light\LightManager.h" />
+    <ClInclude Include="src\Framework\imgui\backends\imgui_impl_dx12.h" />
+    <ClInclude Include="src\Framework\imgui\backends\imgui_impl_win32.h" />
+    <ClInclude Include="src\Framework\imgui\Guizmo\ImGuizmo.h" />
+    <ClInclude Include="src\Framework\imgui\imgui.h" />
+    <ClInclude Include="src\Framework\imgui\imgui_internal.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\BaseBuffer\BaseBuffer.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\BufferPool\BufferPool.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\ConstantBuffer\ConstantBuffer.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\IndexBuffer\IndexBuffer.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\RWStructuredBuffer\RWStructuredBuffer.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\StructuredBuffer\StructuredBuffer.h" />
+    <ClInclude Include="src\Framework\Renderer\Buffer\VertexBuffer\VertexBuffer.h" />
+    <ClInclude Include="src\Framework\Renderer\Camera\Camera.h" />
+    <ClInclude Include="src\Framework\Renderer\Camera\EditorCamera\EditorCamera.h" />
+    <ClInclude Include="src\Framework\Renderer\ColorTarget\ColorTarget.h" />
+    <ClInclude Include="src\Framework\Renderer\Command\CommandList\CommandList.h" />
+    <ClInclude Include="src\Framework\Renderer\Command\CommandQueue\CommandQueue.h" />
+    <ClInclude Include="src\Framework\Renderer\Command\Fence\Fence.h" />
+    <ClInclude Include="src\Framework\Renderer\DepthTarget\DepthTarget.h" />
+    <ClInclude Include="src\Framework\Renderer\DisplayManager\DisplayManager.h" />
+    <ClInclude Include="src\Framework\Renderer\FrameResource\FrameResource.h" />
+    <ClInclude Include="src\Framework\Renderer\Material\Material.h" />
+    <ClInclude Include="src\Framework\Renderer\Material\MaterialManager.h" />
+    <ClInclude Include="src\Framework\Renderer\Pipeline\PipelineManager.h" />
+    <ClInclude Include="src\Framework\Renderer\Pipeline\PipelineState.h" />
+    <ClInclude Include="src\Framework\Renderer\Raytracing\RaytracingManager.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderConstants\RenderConstants.h" />
+    <ClInclude Include="src\Framework\Renderer\Renderer.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\AudioRaytracingPass\AudioRaytracingPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\BasePass\BasePass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\ComputeSkinningPass\ComputeSkinningPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\GeometryPass\GeometryPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\HearingCSPass\HearingCSPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\LightingPass\CloseRayLightingPass\CloseRayLightingPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\LightingPass\LightingPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\LinePass\LinePass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\OutlinePass\OutlinePass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\Bloom\BloomPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\ChromaticAberration\ChromaticAberrationPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\ColorGrading\ColorGradingPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\FilmGrain\FilmGrainPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessManager.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\Sharpen\SharpenPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\ToneMap\TonemapPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\PostProcessPass\Vignette\VignettePass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\RaytracedReflectionPass\RaytracedReflectionPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\RenderPassManager\RenderPassManager.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\ShadowPass\DynamicCSM\DynamicCSMPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\ShadowPass\StaticShadow\StaticShadowPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\Sprite3DPass\Sprite3DPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\TransparentPass\TransparentPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\SpriteRenderer\SpriteRenderer.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas\FontAtlas.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\TextRenderer.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UIPass\UIPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderPass\UnlitPass\UnlitPass.h" />
+    <ClInclude Include="src\Framework\Renderer\RenderTargetManager\RenderTargetManager.h" />
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSigManager.h" />
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignature.h" />
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable\DescriptorTable.h" />
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\RootParameter.h" />
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootSignatureDesc.h" />
+    <ClInclude Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\StaticSampler\StaticSampler.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Effect\Effect.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Effect\EffectManager.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Model\Mesh\Mesh.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Model\Mesh\ResMesh.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Model\Model.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Model\ModelManager.h" />
+    <ClInclude Include="src\Framework\ResourceManager\ResourceCollector.h" />
+    <ClInclude Include="src\Framework\ResourceManager\ResourceManager.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Shader\Shader.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Shader\ShaderManager.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Sound\Sound.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Sound\SoundManager.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Texture\Texture.h" />
+    <ClInclude Include="src\Framework\ResourceManager\Texture\TextureManager.h" />
+    <ClInclude Include="src\Framework\Scene\BaseScene\BaseScene.h" />
+    <ClInclude Include="src\Framework\Scene\BaseScene\ImGui\SceneImGui.h" />
+    <ClInclude Include="src\Framework\Scene\BaseScene\Loader\SceneLoader.h" />
+    <ClInclude Include="src\Framework\Scene\SceneManager\SceneManager.h" />
+    <ClInclude Include="src\Framework\Utility\FileUtil.h" />
+    <ClInclude Include="src\Framework\Utility\Guid.h" />
+    <ClInclude Include="src\Framework\Utility\InlineUtil.h" />
+    <ClInclude Include="src\Framework\Utility\JsonUtil.h" />
+    <ClInclude Include="src\Framework\Window\Window.h" />
+    <ClInclude Include="src\Pch.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\External\Include\meshoptimizer\src\allocator.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\clusterizer.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\indexanalyzer.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\indexcodec.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\indexgenerator.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\meshletcodec.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\meshletutils.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\opacitymap.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\overdrawoptimizer.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\partition.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\quantization.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\rasterizer.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\simplifier.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\spatialorder.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\stripifier.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\tangentspace.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vcacheoptimizer.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vertexcodec.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vertexfilter.cpp" />
+    <ClCompile Include="..\External\Include\meshoptimizer\src\vfetchoptimizer.cpp" />
+    <ClCompile Include="src\Application\GameObject\AudioObject\AudioObjectBase\AudioObjectBase.cpp" />
+    <ClCompile Include="src\Application\GameObject\AudioObject\DemoAudioObj\DemoAudioObj.cpp" />
+    <ClCompile Include="src\Application\GameObject\AudioObject\StunGrenade\StunGrenade.cpp" />
+    <ClCompile Include="src\Application\GameObject\Barrier\Barrier.cpp" />
+    <ClCompile Include="src\Application\GameObject\Camera\ObjectTrackingCamera.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\EnemyBase\EnemyBase.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\AlertReturn\EnemyAlertReturnState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\AlertWait\EnemyAlertWaitState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Alert\EnemyAlertState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Attack\EnemyAttackState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Chase\EnemyChaseState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Patrol\EnemyPatrolState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\State\Stun\EnemyStunState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Enemy\Walker\WalkerEnemy.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\Player.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Deth\PlayerDethState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Idle\PlayerIdleState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Run\PlayerRunState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Sneak\PlayerSneakState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Spawn\PlayerSpawnState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Character\Player\State\Walk\PlayerWalkState.cpp" />
+    <ClCompile Include="src\Application\GameObject\Interaction\Manager\InteractionManager.cpp" />
+    <ClCompile Include="src\Application\GameObject\Interaction\UI\InteractionUI.cpp" />
+    <ClCompile Include="src\Application\GameObject\Item\Pickup\Grenade\PickupGrenade.cpp" />
+    <ClCompile Include="src\Application\GameObject\Item\Pickup\Medicine\Medicine.cpp" />
+    <ClCompile Include="src\Application\GameObject\Item\Pickup\PickupItem.cpp" />
+    <ClCompile Include="src\Application\GameObject\Light\Effect\Flicker\LightEffectFlicker.cpp" />
+    <ClCompile Include="src\Application\GameObject\Light\LightObject.cpp" />
+    <ClCompile Include="src\Application\GameObject\Navigation\Manager\NavigationManager.cpp" />
+    <ClCompile Include="src\Application\GameObject\Navigation\Node\NavigationNode.cpp" />
+    <ClCompile Include="src\Application\GameObject\ObjectiveManager\ObjectiveManager.cpp" />
+    <ClCompile Include="src\Application\GameObject\PatrolRoute\PatrolRoute.cpp" />
+    <ClCompile Include="src\Application\GameObject\Prop\Prop.cpp" />
+    <ClCompile Include="src\Application\GameObject\Road\CrossRoad\CrossRoad.cpp" />
+    <ClCompile Include="src\Application\GameObject\Road\CurveRoad\CurveRoad.cpp" />
+    <ClCompile Include="src\Application\GameObject\Road\EndRoad\EndRoad.cpp" />
+    <ClCompile Include="src\Application\GameObject\Road\StartRoad\StartRoad.cpp" />
+    <ClCompile Include="src\Application\GameObject\Road\StraightRoad\StraightRoad.cpp" />
+    <ClCompile Include="src\Application\GameObject\Room\Room.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Button\Button.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Cursor\Cursor.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Item\ItemUI.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Loading\LoadingUI.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Sound\SoundUI.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Sprite\Sprite.cpp" />
+    <ClCompile Include="src\Application\GameObject\UI\Text\Text.cpp" />
+    <ClCompile Include="src\Application\Scene\GameOverScene\GameOverScene.cpp" />
+    <ClCompile Include="src\Application\Scene\GameScene\GameScene.cpp" />
+    <ClCompile Include="src\Application\Scene\LoadingScene\LoadingScene.cpp" />
+    <ClCompile Include="src\Application\Scene\ResultScene\ResultScene.cpp" />
+    <ClCompile Include="src\Application\Scene\TitleScene\TitleScene.cpp" />
+    <ClCompile Include="src\Framework\Animation\Animator.cpp" />
+    <ClCompile Include="src\Framework\App.cpp" />
+    <ClCompile Include="src\Framework\Audio\AudioEngine\AudioEngine.cpp" />
+    <ClCompile Include="src\Framework\Audio\AudioSource\AudioSource.cpp" />
+    <ClCompile Include="src\Framework\Core\Collision\CollisionAlgorithms.cpp" />
+    <ClCompile Include="src\Framework\Core\Collision\CollisionManager.cpp" />
+    <ClCompile Include="src\Framework\Core\InputManager.cpp" />
+    <ClCompile Include="src\Framework\Core\ObjectFactory.cpp" />
+    <ClCompile Include="src\Framework\Core\Time.cpp" />
+    <ClCompile Include="src\Framework\GameObject\GameObject.cpp" />
+    <ClCompile Include="src\Framework\Graphics\DescriptorPool\DescriptorPool.cpp" />
+    <ClCompile Include="src\Framework\Graphics\Graphics.cpp" />
+    <ClCompile Include="src\Framework\Graphics\Light\LightManager.cpp" />
+    <ClCompile Include="src\Framework\imgui\backends\imgui_impl_dx12.cpp" />
+    <ClCompile Include="src\Framework\imgui\backends\imgui_impl_win32.cpp" />
+    <ClCompile Include="src\Framework\imgui\Guizmo\ImGuizmo.cpp" />
+    <ClCompile Include="src\Framework\imgui\imgui.cpp" />
+    <ClCompile Include="src\Framework\imgui\imgui_draw.cpp" />
+    <ClCompile Include="src\Framework\imgui\imgui_tables.cpp" />
+    <ClCompile Include="src\Framework\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Buffer\IndexBuffer\IndexBuffer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Buffer\RWStructuredBuffer\RWStructuredBuffer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Buffer\StructuredBuffer\StructuredBuffer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Buffer\VertexBuffer\VertexBuffer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Camera\Camera.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Camera\EditorCamera\EditorCamera.cpp" />
+    <ClCompile Include="src\Framework\Renderer\ColorTarget\ColorTarget.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Command\CommandList\CommandList.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Command\CommandQueue\CommandQueue.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Command\Fence\Fence.cpp" />
+    <ClCompile Include="src\Framework\Renderer\DepthTarget\DepthTarget.cpp" />
+    <ClCompile Include="src\Framework\Renderer\DisplayManager\DisplayManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Material\Material.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Material\MaterialManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Pipeline\PipelineManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Pipeline\PipelineState.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Raytracing\RaytracingManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\Renderer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\AudioRaytracingPass\AudioRaytracingPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\BasePass\BasePass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\ComputeSkinningPass\ComputeSkinningPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\GeometryPass\GeometryPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\HearingCSPass\HearingCSPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\LightingPass\CloseRayLightingPass\CloseRayLightingPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\LightingPass\LightingPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\LinePass\LinePass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\OutlinePass\OutlinePass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\Bloom\BloomPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\ChromaticAberration\ChromaticAberrationPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\ColorGrading\ColorGradingPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\FilmGrain\FilmGrainPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\PostProcessPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\Sharpen\SharpenPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\ToneMap\TonemapPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\PostProcessPass\Vignette\VignettePass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\RaytracedReflectionPass\RaytracedReflectionPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\RenderPassManager\RenderPassManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\ShadowPass\DynamicCSM\DynamicCSMPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\ShadowPass\StaticShadow\StaticShadowPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\Sprite3DPass\Sprite3DPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\TransparentPass\TransparentPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\SpriteRenderer\SpriteRenderer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\FontAtlas\FontAtlas.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\TextRenderer\TextRenderer.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UIPass\UIPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderPass\UnlitPass\UnlitPass.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RenderTargetManager\RenderTargetManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSigManager.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignature.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\DescriptorTable\DescriptorTable.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootParameter\RootParameter.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\RootSignatureDesc.cpp" />
+    <ClCompile Include="src\Framework\Renderer\RootSignature\RootSignatureDesc\StaticSampler\StaticSampler.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Effect\Effect.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Effect\EffectManager.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Model\Mesh\Mesh.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Model\Mesh\ResMesh.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Model\Model.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Model\ModelManager.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\ResourceManager.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Shader\Shader.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Shader\ShaderManager.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Sound\Sound.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Sound\SoundManager.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Texture\Texture.cpp" />
+    <ClCompile Include="src\Framework\ResourceManager\Texture\TextureManager.cpp" />
+    <ClCompile Include="src\Framework\Scene\BaseScene\BaseScene.cpp" />
+    <ClCompile Include="src\Framework\Scene\BaseScene\ImGui\SceneImGui.cpp" />
+    <ClCompile Include="src\Framework\Scene\BaseScene\Loader\SceneLoader.cpp" />
+    <ClCompile Include="src\Framework\Scene\SceneManager\SceneManager.cpp" />
+    <ClCompile Include="src\Framework\Utility\FileUtil.cpp" />
+    <ClCompile Include="src\Framework\Window\Window.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\Pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pch.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\Shaders\Source\BakeUtil.hlsli" />
+    <None Include="Assets\Shaders\Source\BRDF.hlsli" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <DXCTask Include="Assets\Shaders\Source\AS\CSMShader_AS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Amplification</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Amplification</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\AS\Mesh_AS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Amplification</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Amplification</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\AS\StaticShader_AS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Amplification</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Amplification</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Compute\AudioHearing_CS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Compute\ComputeSkinning_CS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">4.0</ShaderModel>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\DeferredLighting\DeferredLighting_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\DeferredLighting\Fullscreen_VS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\GBuffer_Opaque\GBuffer_Opaque_MS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Mesh</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Mesh</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\GBuffer_Opaque\GBuffer_Opaque_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\GBuffer_Opaque\GBuffer_Opaque_VS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\OutLine\Outline_MS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Mesh</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Mesh</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\OutLine\Outline_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_BloomBlur_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_BloomBright_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_BloomComposite_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_ChromaticAberration_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_ColorGrading_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_FilmGrain_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_Sharpen_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_Tonemap_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\PostProcess\PP_Vignette_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Raytracing\Reflection_Raytracing.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Library</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Library</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Raytracing\Lighting_Raytracing.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Library</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Library</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Shadow\Shadow_MS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Mesh</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Mesh</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Shadow\StaticShadow_MS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Mesh</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Mesh</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Sprite3D\Sprite3D_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Sprite3D\Sprite3D_VS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\UI\UI_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\UI\UI_VS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Unlit\Unlit_MS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Mesh</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Mesh</ShaderType>
+    </DXCTask>
+    <DXCTask Include="Assets\Shaders\Source\Unlit\Unlit_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </DXCTask>
+    <FxCompile Include="Assets\Shaders\Source\Line\Line_PS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <FileType>Document</FileType>
+    </FxCompile>
+    <FxCompile Include="Assets\Shaders\Source\Line\Line_VS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <FileType>Document</FileType>
+    </FxCompile>
+    <DXCTask Include="Assets\Shaders\Source\Raytracing\Audio_Raytracing.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Library</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">_6_6</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Geometry</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Geometry</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Library</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">_6_6</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </EntryPointName>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </EntryPointName>
+      <FileType>Document</FileType>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">"$(WindowsSDK_ExecutablePath_x64)\dxc.exe" /T lib_6_6 /Fo "%(RelativeDir)%(Filename).cso" "%(FullPath)"</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(RelativeDir)%(Filename).cso</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">"$(WindowsSDK_ExecutablePath_x64)\dxc.exe" /T lib_6_6 /Fo "%(RelativeDir)%(Filename).cso" "%(FullPath)"</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(RelativeDir)%(Filename).cso</Outputs>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)Assets\Shaders\Compiled\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)Assets/Shaders/Compiled/%(Filename).cso</ObjectFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </HeaderFileOutput>
+      <EnableDebuggingInformation Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</EnableDebuggingInformation>
+      <TreatWarningAsError Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</TreatWarningAsError>
+      <TreatWarningAsError Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</TreatWarningAsError>
+    </DXCTask>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="MyGameResource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="icon1.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <PropertyGroup>
+    <DXCToolPath>C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64</DXCToolPath>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg">
+    <VcpkgEnabled>false</VcpkgEnabled>
+  </PropertyGroup>
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="packages\directxtk12_desktop_2019.2025.10.28.1\build\native\directxtk12_desktop_2019.targets" Condition="Exists('packages\directxtk12_desktop_2019.2025.10.28.1\build\native\directxtk12_desktop_2019.targets')" />
+    <Import Project="packages\directxtex_desktop_win10.2026.5.8.1\build\native\directxtex_desktop_win10.targets" Condition="Exists('packages\directxtex_desktop_win10.2026.5.8.1\build\native\directxtex_desktop_win10.targets')" />
+    <Import Project="packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.targets" Condition="Exists('packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.targets')" />
+    <Import Project="Dxc.targets" />
+  </ImportGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>このプロジェクトは、このコンピューター上にない NuGet パッケージを参照しています。それらのパッケージをダウンロードするには、[NuGet パッケージの復元] を使用します。詳細については、http://go.microsoft.com/fwlink/?LinkID=322105 を参照してください。見つからないファイルは {0} です。</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\directxtk12_desktop_2019.2025.10.28.1\build\native\directxtk12_desktop_2019.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\directxtk12_desktop_2019.2025.10.28.1\build\native\directxtk12_desktop_2019.targets'))" />
+    <Error Condition="!Exists('packages\directxtex_desktop_win10.2026.5.8.1\build\native\directxtex_desktop_win10.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\directxtex_desktop_win10.2026.5.8.1\build\native\directxtex_desktop_win10.targets'))" />
+    <Error Condition="!Exists('packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.props'))" />
+    <Error Condition="!Exists('packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.Direct3D.D3D12.1.619.2\build\native\Microsoft.Direct3D.D3D12.targets'))" />
+  </Target>
+</Project>
